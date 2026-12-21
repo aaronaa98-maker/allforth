@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+<title>구미교회, 드림팀, 최이레 목사님, 임원진의 일생을 건 주식 한판</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#FFF8EA;
+    --ink-2:#FFFFFF;
+    --ink-3:#FFF0D2;
+    --parchment:#3B2A10;
+    --parchment-dim:#6A5532;
+    --gold:#F0A500;
+    --gold-soft:#B86E00;
+    --up:#16A05A;
+    --up-bg:rgba(22,160,90,0.12);
+    --down:#E5483B;
+    --down-bg:rgba(229,72,59,0.12);
+    --bronze:#7A5C2E;
+    --text:#2E2514;
+    --muted:#85785F;
+    --serif:'Noto Serif KR', serif;
+    --sans:'Noto Sans KR', sans-serif;
+    --mono:'IBM Plex Mono', monospace;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  html,body{margin:0; padding:0; background:var(--ink); color:var(--text); font-family:var(--sans); min-height:100%; overscroll-behavior-y:none;}
+  body{
+    background:
+      radial-gradient(ellipse 900px 500px at 15% -10%, rgba(255,196,60,0.28), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 100% 0%, rgba(255,140,100,0.14), transparent 55%),
+      var(--ink);
+  }
+  #ticker-wrap{
+    position:sticky; top:0; z-index:50;
+    background:linear-gradient(180deg, var(--ink-3), var(--ink-2) 90%);
+    border-bottom:1px solid rgba(240,165,0,0.35);
+    overflow:hidden; height:34px; display:flex; align-items:center;
+  }
+  #ticker{
+    display:inline-flex; white-space:nowrap; gap:48px;
+    animation:scroll-left 32s linear infinite;
+    padding-left:100%;
+    font-family:var(--mono); font-size:12px; letter-spacing:.03em; color:var(--gold-soft);
+  }
+  #ticker span.co{color:var(--parchment-dim);}
+  @keyframes scroll-left{ from{transform:translateX(0);} to{transform:translateX(-100%);} }
+
+  .wrap{max-width:560px; margin:0 auto; padding:20px 18px 64px;}
+  .brand{text-align:center; margin:22px 0 26px;}
+  .brand .eyebrow{font-family:var(--mono); font-size:11px; letter-spacing:.22em; color:var(--gold-soft); text-transform:uppercase;}
+  .brand h1{
+    font-family:var(--serif); font-weight:900; font-size:27px; line-height:1.3; margin:8px 0 4px; color:var(--parchment);
+    letter-spacing:-0.01em;
+  }
+  .brand .sub{font-size:13px; color:var(--muted);}
+
+  .card{
+    background:linear-gradient(180deg, var(--ink-3), var(--ink-2));
+    border:1px solid rgba(240,165,0,0.22);
+    border-radius:14px; padding:20px; margin-bottom:14px;
+    box-shadow:0 10px 30px -14px rgba(120,80,0,0.22);
+  }
+  .role-grid{display:grid; grid-template-columns:1fr; gap:14px; margin-top:8px;}
+  .role-btn{
+    display:flex; align-items:center; gap:14px; text-align:left;
+    background:var(--ink-3); border:1px solid rgba(240,165,0,0.3); border-radius:14px;
+    padding:18px; color:var(--text); font-family:var(--sans); cursor:pointer; transition:.15s;
+  }
+  .role-btn:active{transform:scale(0.98);}
+  .role-btn .ic{font-size:26px;}
+  .role-btn b{font-family:var(--serif); font-size:16px; color:var(--parchment); display:block;}
+  .role-btn small{color:var(--muted); font-size:12px;}
+
+  label{display:block; font-size:12px; color:var(--muted); margin-bottom:6px; letter-spacing:.02em;}
+  input[type=text], input[type=password], input[type=number]{
+    width:100%; padding:13px 14px; border-radius:10px; border:1px solid rgba(240,165,0,0.3);
+    background:var(--ink); color:var(--parchment); font-family:var(--sans); font-size:15px; outline:none;
+  }
+  input:focus{border-color:var(--gold);}
+  .btn{
+    width:100%; padding:14px; border-radius:10px; border:none; cursor:pointer;
+    font-family:var(--sans); font-weight:700; font-size:14.5px; letter-spacing:.01em; margin-top:12px;
+    background:var(--gold); color:#1a1305; transition:.15s;
+  }
+  .btn:active{transform:scale(0.98);}
+  .btn.secondary{background:transparent; border:1px solid rgba(240,165,0,0.4); color:var(--gold-soft);}
+  .btn.ghost{background:transparent; border:1px solid rgba(110,80,20,0.14); color:var(--muted);}
+  .btn.danger{background:transparent; border:1px solid rgba(229,72,59,0.5); color:var(--down);}
+  .btn:disabled{opacity:.4; cursor:not-allowed;}
+  .btn-row{display:flex; gap:10px;}
+  .btn-row .btn{margin-top:0;}
+
+  .cash-badge{
+    display:flex; align-items:center; justify-content:space-between;
+    background:var(--ink); border:1px solid rgba(240,165,0,0.35); border-radius:12px;
+    padding:14px 16px; margin-bottom:16px;
+    position:sticky; top:34px; z-index:40;
+    box-shadow:0 8px 20px -10px rgba(120,80,0,0.22);
+  }
+  .cash-badge .lbl{font-size:11px; color:var(--muted); letter-spacing:.08em; text-transform:uppercase;}
+  .cash-badge .amt{font-family:var(--mono); font-size:22px; color:var(--gold-soft); font-weight:600;}
+
+  .round-pips{display:flex; gap:6px; justify-content:center; margin-bottom:18px;}
+  .pip{width:30px; height:4px; border-radius:2px; background:rgba(110,80,20,0.12);}
+  .pip.done{background:var(--gold);}
+  .pip.now{background:var(--gold-soft);}
+
+  .narration{
+    font-family:var(--serif); font-size:14.5px; line-height:1.75; color:var(--parchment-dim);
+    background:rgba(240,165,0,0.06); border-left:3px solid var(--gold); padding:14px 16px; border-radius:6px;
+    margin-bottom:18px;
+  }
+  .round-tag{font-family:var(--mono); font-size:11px; color:var(--gold-soft); letter-spacing:.14em; text-transform:uppercase;}
+  .round-title{font-family:var(--serif); font-size:22px; font-weight:900; color:var(--parchment); margin:4px 0 14px;}
+
+  .co-card{
+    border:1px solid rgba(110,80,20,0.10); border-radius:12px; padding:14px; margin-bottom:10px;
+    background:var(--ink);
+  }
+  .co-card.selected{border-color:var(--gold); background:rgba(240,165,0,0.08);}
+  .co-head{display:flex; align-items:center; gap:10px; margin-bottom:6px;}
+  .co-head .ic{font-size:20px;}
+  .co-head b{font-family:var(--serif); font-size:16px; color:var(--parchment);}
+  .co-desc{font-size:12.5px; color:var(--muted); line-height:1.5; margin-bottom:10px;}
+  .co-actions{display:flex; gap:8px; align-items:center;}
+  .hint-btn{
+    font-family:var(--mono); font-size:11.5px; padding:8px 10px; border-radius:8px;
+    background:transparent; border:1px dashed rgba(240,165,0,0.5); color:var(--gold-soft); cursor:pointer;
+  }
+  .hint-btn:disabled{opacity:.5; cursor:default; border-style:solid;}
+  .hint-result{font-family:var(--mono); font-weight:700; font-size:13px; padding:7px 10px; border-radius:8px;}
+  .hint-result.up{color:var(--up); background:var(--up-bg);}
+  .hint-result.down{color:var(--down); background:var(--down-bg);}
+  .pick-btn{
+    flex:1; padding:9px; border-radius:8px; border:1px solid rgba(110,80,20,0.16); background:transparent;
+    color:var(--text); font-size:13px; cursor:pointer;
+  }
+  .pick-btn.active{background:var(--gold); border-color:var(--gold); color:#1a1305; font-weight:700;}
+
+  .invest-box{margin-top:16px;}
+  .amt-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-top:8px;}
+  .amt-btn{padding:13px 0; border-radius:10px; border:1px solid rgba(240,165,0,0.35); background:var(--ink-3); color:var(--gold-soft); font-family:var(--mono); font-size:14px; font-weight:700; cursor:pointer;}
+  .amt-btn.active{background:var(--gold); border-color:var(--gold); color:#1a1305;}
+  .amt-btn:disabled{opacity:.3; cursor:not-allowed;}
+  .step-btn{width:44px; height:44px; border-radius:10px; border:1px solid rgba(240,165,0,0.35); background:var(--ink-3); color:var(--gold-soft); font-size:18px; cursor:pointer;}
+  .status-line{text-align:center; font-size:12px; color:var(--muted); margin-top:10px;}
+
+  .result-row{display:flex; align-items:center; justify-content:space-between; padding:11px 0; border-bottom:1px solid rgba(110,80,20,0.08);}
+  .result-row:last-child{border-bottom:none;}
+  .result-row .name{display:flex; align-items:center; gap:8px; font-family:var(--serif); font-size:15px;}
+  .pct{font-family:var(--mono); font-weight:700; font-size:14px; padding:4px 9px; border-radius:7px;}
+  .pct.up{color:var(--up); background:var(--up-bg);}
+  .pct.down{color:var(--down); background:var(--down-bg);}
+  .my-pick{outline:1px solid var(--gold); border-radius:8px; padding:8px 8px; margin:0 -8px;}
+
+  .outcome-banner{text-align:center; padding:18px; border-radius:12px; margin-bottom:18px;}
+  .outcome-banner.up{background:var(--up-bg); border:1px solid rgba(22,160,90,0.45);}
+  .outcome-banner.down{background:var(--down-bg); border:1px solid rgba(229,72,59,0.4);}
+  .outcome-banner.flat{background:rgba(110,80,20,0.05); border:1px solid rgba(110,80,20,0.14);}
+  .outcome-banner .big{font-family:var(--mono); font-size:26px; font-weight:700;}
+  .outcome-banner .small{font-size:12px; color:var(--muted); margin-top:4px;}
+
+  table.dash{width:100%; border-collapse:collapse; font-size:13px;}
+  table.dash th{text-align:left; color:var(--muted); font-weight:500; font-size:11px; letter-spacing:.05em; padding:6px 8px; border-bottom:1px solid rgba(110,80,20,0.12);}
+  table.dash td{padding:10px 8px; border-bottom:1px solid rgba(110,80,20,0.06); font-family:var(--mono);}
+  .rank-badge{display:inline-block; width:22px; height:22px; border-radius:6px; text-align:center; line-height:22px; font-size:12px; font-weight:700; background:var(--ink); margin-right:6px;}
+  .rank-badge.g{background:var(--gold); color:#1a1305;}
+  .rank-badge.s{background:#B9C2D0; color:#1a1305;}
+  .rank-badge.b{background:#B4813F; color:#1a1305;}
+
+  .dot{width:8px; height:8px; border-radius:50%; display:inline-block; margin-right:6px;}
+  .dot.on{background:var(--up); box-shadow:0 0 6px var(--up);}
+  .dot.off{background:var(--muted);}
+
+  .footer-note{text-align:center; font-size:11px; color:var(--muted); margin-top:22px; line-height:1.6;}
+  .link-btn{background:none; border:none; color:var(--gold-soft); font-size:12.5px; text-decoration:underline; cursor:pointer; padding:0;}
+  .divider{height:1px; background:rgba(110,80,20,0.1); margin:16px 0;}
+  .center{text-align:center;}
+  .muted{color:var(--muted);}
+  .trophy{font-size:44px; text-align:center; margin-bottom:6px;}
+</style>
+</head>
+<body>
+<div id="ticker-wrap"><div id="ticker"></div></div>
+<div class="wrap" id="app"></div>
+
+<script type="module">
+/* =====================================================================
+   ⚡ Supabase 설정 — 아래 SUPABASE_URL, SUPABASE_ANON_KEY 값을 본인의
+   Supabase 프로젝트 값으로 교체하세요.
+   (Supabase 대시보드 > 프로젝트 선택 > Settings(⚙️) > API 에서 복사)
+   ===================================================================== */
+import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+
+const SUPABASE_URL = "https://xtiuxdumrpneeqdwwswg.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_RqIaGdeYy1Zk3HyF9lKplA_GOyKonWl";
+const TABLE = "bibleinc_store"; // Supabase에 만든 테이블 이름 (바꾸지 않아도 됩니다)
+
+// 일부 미리보기/앱 내 브라우저는 fetch를 postMessage로 중계하면서 Headers 객체를 복제하지 못해
+// DataCloneError를 낸다. Headers를 일반 객체로 바꿔서 넘기면 이 문제를 피할 수 있다.
+const safeFetch = (url, opts = {}) => {
+  try{
+    if(opts && typeof Headers !== "undefined" && opts.headers instanceof Headers){
+      const h = {}; opts.headers.forEach((v, k) => { h[k] = v; });
+      opts = Object.assign({}, opts, { headers: h });
+    }
+  }catch(_){}
+  return fetch(url, opts);
+};
+const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { global: { fetch: safeFetch } });
+/* ===================================================================== */
+
+/* ==================== 데이터 정의 ==================== */
+const COMPANY_ORDER = ["교회력","드림찬양팀","목사님","청년임원단"];
+const COMPANY_META_RAW = {
+  "교회력":     {icon:"⛪", tag:"한 해의 은혜 시즌"},
+  "드림찬양팀": {icon:"🎸", tag:"찬양으로 달리는 팀"},
+  "목사님":     {icon:"👨‍👧‍👦", tag:"세 자녀의 아빠"},
+  "청년임원단": {icon:"🔥", tag:"열정 방전 직전"}
+};
+// 예전 게임(다른 회사 이름)의 기록이 서버에 남아 있어도 화면이 멈추지 않도록 기본값을 돌려준다.
+const COMPANY_META = new Proxy(COMPANY_META_RAW, {
+  get:(t,k)=> t[k] || {icon:"❔", tag:""}
+});
+
+const ROUNDS = [
+  {
+    id:1, title:"1라운드 (1~2월)", subtitle:"새해 개장 종소리 땡땡땡! 🔔",
+    narration:"🔔 땡땡땡! 새해 첫 거래일, 일생을 건 주식 한판 증시가 개장했습니다! 결심카드로 불타오르는 교회력, 인스타 계정부터 파고 보는 찬양팀, 방학이 시작되자마자 이미 지쳐버린 목사님, 겨울수련회 열정으로 가득 찬 청년 임원단까지. 새해 첫 투자, 과연 누구의 손을 들어줄까요?",
+    companies:{
+      "교회력":{pct:0.10, hint:"새해의 첫 페이지! 가장 먼저 채워야 할 건 뭘까요? ✍️", desc:"새해 영적생활 결심카드를 쓰고 성경일독에 도전하며 신앙 시동을 부릉부릉! 교회학교 겨울행사와 구역지도자 수련회까지 이어지며 공동체의 새 출발을 알렸습니다."},
+      "드림찬양팀":{pct:0.20, hint:"드림찬양팀… 도대체 뭐하는 곳이에요? 🎶", desc:"드림찬양팀 인스타그램 계정 오픈! 사역 소식과 셋리스트를 공유하며 'SNS 스타 찬양팀'을 향한 첫걸음을 뗐습니다."},
+      "목사님":{pct:-1.50, hint:"목사님은 세 자녀의 아빠입니다. 👨‍👧‍👦", desc:"세 자녀가 동시에 겨울방학에 돌입! 집이 순식간에 놀이터이자 전쟁터가 되며 목사님의 평온한 일상은 거래정지를 당했습니다."},
+      "청년임원단":{pct:0.20, hint:"새해 첫 출발, 겨울수련회에서 얻은 것은 무엇일까? ❄️", desc:"겨울수련회로 청년부의 한 해를 믿음으로 힘차게 시작! 새해를 향한 열정과 의욕이 가득해 임원단 주가는 시작부터 쭉쭉 올랐습니다."}
+    }
+  },
+  {
+    id:2, title:"2라운드 (3~4월)", subtitle:"십자가부터 만우절까지, 롤러코스터 시즌 🎢",
+    narration:"🌸 봄바람과 함께 2라운드 개장! 사순절을 지나 부활절을 맞은 교회, 만우절 특송에 도전장을 내민 찬양팀, 드디어 개학해 해방감에 눈물 흘리는 목사님, 그리고 새생명축제 준비에 영혼까지 갈아 넣는 청년 임원단. 봄은 과연 모두에게 따뜻할까요?",
+    companies:{
+      "교회력":{pct:0.20, hint:"고난의 여정을 지나, 복음의 지평을 넓히는 시간! ✝️", desc:"사순절 40일 '제자의 길'을 걷고 부활절을 맞으며 신앙을 돌아보았습니다. 이어진 선교주일엔 선교 파트너 초청, 선교기도회, 전도 실습, 선교 세미나까지! 복음의 지평이 쭈욱 넓어졌습니다."},
+      "드림찬양팀":{pct:-1.50, hint:"십계명 중 9계명… 만우절엔 유독 지키기 어려운 그 계명 🤥", desc:"만우절 기념 'Re:드림' 특송! 새로운 포지션에 도전하며 한 달 내내 치열하게 연습했지만, 시행착오의 연속이었습니다. 거짓말 같은 난관이 줄줄이 이어졌습니다."},
+      "목사님":{pct:0.20, hint:"3월은 새로운 학기의 시작이다. 🎒", desc:"드디어 개학! 공교육 만세! 목사님 집에 평화가 찾아오고, 주가는 소리 없이 반등했습니다."},
+      "청년임원단":{pct:-0.20, hint:"새 생명을 맞이하기 위해 가장 먼저 소진된 것은 무엇일까? 🔋", desc:"뒤나미스 플러스 새생명축제까지 쉴 틈 없는 일정! 회의와 준비를 거듭하며 임원단 업무량은 폭증하고 체력은 급전직하했습니다. 행사는 은혜로웠지만, 준비한 사람들의 주가는 하락세였습니다."}
+    }
+  },
+  {
+    id:3, title:"3라운드 (5~6월)", subtitle:"가정의 달, 지갑이 우는 달 💸",
+    narration:"🌹 5월, 가정의 달! 사랑을 표현할 일은 많은데 지갑은 얇아지는 시즌입니다. 새 일꾼을 세우느라 고민이 깊은 교회, MT로 똘똘 뭉친 찬양팀, 다자녀 가정의 경제 현실을 마주한 목사님, 그리고 비전트립 취소라는 날벼락을 맞은 임원단. 이번 라운드, 살얼음판입니다!",
+    companies:{
+      "교회력":{pct:-0.30, hint:"새로운 일꾼을 세우는 과정, 공동체의 선택이 시작되었다! 🗳️", desc:"어버이주일과 가정 세미나로 가정의 의미를 되새기고, 공동의회로 새 일꾼을 세웠습니다. 다만 새 리더십과 공동체의 방향을 정하는 과정에서 고민과 조율이 이어졌습니다."},
+      "드림찬양팀":{pct:0.40, hint:"친목과 단합의 장은 즐겁다. 🍖", desc:"드림 MT 출발! 함께 먹고, 웃고, 은혜까지 나누며 팀워크 게이지가 가득 찼습니다."},
+      "목사님":{pct:-3.00, hint:"5월은 사랑을 표현해야 하는 날이 유독 많은 달이다. 💐", desc:"가정의 달을 맞아 다자녀 가정의 경제적 현실을 온몸으로 체감했습니다. 어린이날, 어버이날… 지갑이 먼저 기도하기 시작했습니다. 🙏"},
+      "청년임원단":{pct:-1.40, hint:"비전트립과 소풍, 우천 시 취소 특집 ☔", desc:"오래 준비한 비전트립이 국제 정세 불안으로 취소되고, 청년부 소풍마저 우천으로 하루 만에 프로그램을 전면 변경! 위기 대응 능력은 +1 올랐지만, 누적된 피로로 임원단 주가는 큰 폭으로 하락했습니다."}
+    }
+  },
+  {
+    id:4, title:"4라운드 (7~8월)", subtitle:"무더위 속 수련회 대전 ☀️",
+    narration:"☀️ 한여름의 거래장, 열기가 후끈합니다! 재정비에 여념 없는 교회, 음악교실에 머리가 지끈한 찬양팀, 은혜는 상한가인데 체력은 하한가인 목사님, 그리고 하루 만에 수련회를 뚝딱 만들어낸 청년 임원단. 이번 여름, 과연 누가 웃을까요?",
+    companies:{
+      "교회력":{pct:-1.00, hint:"몸과 마음을 새롭게 하고, 다가올 큰 날을 기다리던 시기! 🧹", desc:"구역지도자 수련회와 교회 대청소, Wake Up 모임으로 공동체를 재정비했습니다. 그런데 여름 사역에 창립 40주년 준비까지 겹치며 여러 부서와 봉사자들의 수고가 한곳에 몰렸습니다."},
+      "드림찬양팀":{pct:-1.20, hint:"삶은 배움의 연속이다. 📚", desc:"딩동댕 음악교실 개강! 음악적 지식은 쑥쑥 늘었지만, 생소하고 낯선 개념들이 쏟아져 머릿속이 '딩동댕'이 아니라 '땡!'이 되었습니다."},
+      "목사님":{pct:-2.00, hint:"목회자에게 여름은 사역의 계절이다. 🌞", desc:"교육부 여름사역, 청년부 수련회, 웨이크업까지 풀코스 완주! 은혜는 상한가, 체력은 하한가를 동시에 찍었습니다."},
+      "청년임원단":{pct:1.00, hint:"아웃리치 → 수련회, 단 하루 만에 변경! 🔄", desc:"5월부터 답사까지 다녀온 국내 아웃리치가 현지 사정으로 수련회로 전환되는 대반전! 우천 취소 특집의 경험을 살려 하루 만에 장소 섭외부터 프로그램까지 완성, 청년부를 사랑 가득한 LOVE PROJECT로 이끌었습니다. 임원단 주가 대폭 상승!"}
+    }
+  },
+  {
+    id:5, title:"5라운드 (9~10월)", subtitle:"창립 40주년, 은혜의 가을 🍂",
+    narration:"🍂 천고마비의 계절, 시장에도 가을바람이 붑니다. 창립 40주년을 맞아 기념예배를 드리는 교회, 오이도에서 새우구이로 교제하는 찬양팀, 목회 만족도 사상 최고가를 경신한 목사님. 그런데 수련회 후폭풍에 휘청이는 임원단은… 과연 괜찮을까요?",
+    companies:{
+      "교회력":{pct:0.30, hint:"숫자 네 개가 말해주는 하나님의 은혜, 새로운 역사의 시작! 🎂", desc:"창립 40주년 기념예배와 임직식으로 교회의 역사를 돌아보고 새 일꾼들을 세웠습니다. 고향교회 초청 부흥회와 기념행사까지, 공동체가 함께 기쁨과 은혜를 나눴습니다."},
+      "드림찬양팀":{pct:0.30, hint:"가을은 천고마비의 계절이다. 🐴", desc:"오이도로 가을 소풍 출발! 제철 맞은 새우구이를 먹으며 대화를 나누고 교제하는 힐링 타임을 가졌습니다. 🦐"},
+      "목사님":{pct:0.50, hint:"청년부가 열심히 준비한 행사들이 결실을 맺고, 청년들과 함께 가을을 즐겼다. 🍁", desc:"뒤나미스 플러스로 은혜 충전, 청년부 소풍으로 행복 충전! 목회 만족도가 사상 최고가를 경신했습니다."},
+      "청년임원단":{pct:-0.30, hint:"수련회 변경의 여파, 그리고 뒤나미스 플러스의 준비 🪫", desc:"수련회 변경에 모든 힘을 쏟아부은 임원들의 체력과 정신력은 바닥! '조금만 쉬자'는 보상심리에 하반기 뒤나미스 플러스 준비도 늦어졌습니다. 한밀과 신재웅 목사님의 설교로 은혜는 받았지만, 임원들의 지침은 계속되어 주가는 하락했습니다."}
+    }
+  },
+  {
+    id:6, title:"6라운드 (11~12월)", subtitle:"감사와 연말정산의 계절 🎄",
+    narration:"🎄 한 해의 마지막 거래일! 추수감사와 성탄절로 은혜를 정산하는 교회, 40주년 음악회에 혼신을 다한 찬양팀, 3박 4일 일본행을 감행한 목사님, 그리고 새 임원을 맞이하는 청년부. 올해 마지막 승자는 과연 누구일까요?",
+    companies:{
+      "교회력":{pct:-0.20, hint:"한 해의 열매를 돌아보고, 또 다른 시작을 기다리는 시간 🍎", desc:"추수감사주일, 창립 40주년 기념음악회, 전도실천의 날, 성탄절까지 한 해의 은혜를 돌아보았습니다. 다만 연말 행사와 새해 준비 일정이 줄줄이 이어지며 공동체의 에너지가 사방으로 분산되었습니다."},
+      "드림찬양팀":{pct:-1.50, hint:"구미교회는 올해로 창립 40주년을 맞이했다. 🎉", desc:"40주년 기념 음악회에서 '만물의 주인'과 '오직 예수'를 부르며 은혜가 가득했지만… 체력은 방전! 마이크를 내려놓는 순간 몸이 먼저 기도하고 있었습니다. 🎤"},
+      "목사님":{pct:0.40, hint:"목사님은 집을 나섰다. 🧳", desc:"세 아이의 아빠가 육아에서 벗어나 청년들과 일본 3박 4일 출국에 성공했습니다! 비행기가 이륙하는 순간, 주가도 함께 이륙했습니다. ✈️"},
+      "청년임원단":{pct:0.40, hint:"튀르키예에서는 멈췄던 여정, 이번에는 일본으로 떠나는 데 성공했다! 🛫", desc:"청년1·2부 정기총회로 한 해를 정리하고 새 임원을 선출, 제3기 나가사키 청년비전트립으로 선교 도전을 이어갔습니다. 연탄 1,600장 봉사에 온세대예배, 웰커밍데이, 신구임원 리더십 수련회까지! 바쁜 일정 속에서도 마지막 사명을 완수하며 임원단 주가가 반등했습니다."}
+    }
+  }
+];
+const TOTAL_ROUNDS = ROUNDS.length;
+
+const START_CASH = 10;
+const HINT_COST = 2;
+const FACILITATOR_PIN = "0602";
+const GAME_KEY = "bibleinc_game_v1";
+const REGISTRY_KEY = "bibleinc_registry_v1";
+const teamKey = (n)=> "bibleinc_team_v1_" + encodeURIComponent(n);
+
+/* ==================== 스토리지 헬퍼 (Supabase) ==================== */
+let lastStorageError = null;
+
+// 에러 객체를 그대로 console.error에 넘기면 일부 브라우저 환경에서
+// (Headers 등 복제 불가능한 값이 섞여있을 때) DataCloneError가 발생해
+// 진짜 원인을 가려버릴 수 있다. 항상 안전한 문자열로 변환해서 사용한다.
+function safeErrStr(e){
+  try{
+    if(!e) return "알 수 없는 오류";
+    if(typeof e === "string") return e;
+    if(e.message) return e.message;
+    return JSON.stringify(e, (k, v)=> (typeof Headers !== "undefined" && v instanceof Headers) ? "[Headers]" : v);
+  }catch(_){ return "알 수 없는 오류 (직렬화 불가)"; }
+}
+
+async function sget(key){
+  try{
+    const { data, error } = await supabase.from(TABLE).select("value").eq("key", key).maybeSingle();
+    if(error){ const msg = safeErrStr(error); console.error("supabase get error:", msg); lastStorageError = msg; return null; }
+    lastStorageError = null;
+    return data ? data.value : null;
+  }catch(e){ const msg = safeErrStr(e); console.error("supabase get error:", msg); lastStorageError = msg; return null; }
+}
+async function sset(key, val){
+  try{
+    const { error } = await supabase.from(TABLE).upsert({ key, value: val });
+    if(error){ const msg = safeErrStr(error); console.error("supabase set error:", msg); lastStorageError = msg; return false; }
+    lastStorageError = null;
+    return true;
+  }catch(e){ const msg = safeErrStr(e); console.error("supabase set error:", msg); lastStorageError = msg; return false; }
+}
+async function sdel(key){
+  try{ await supabase.from(TABLE).delete().eq("key", key); }catch(e){ /* ignore */ }
+}
+
+async function getGameState(){
+  let gs = await sget(GAME_KEY);
+  if(!gs){ gs = {phase:"lobby", round:1}; await sset(GAME_KEY, gs); }
+  return gs;
+}
+async function setGameState(patch){
+  const gs = await getGameState();
+  const next = Object.assign({}, gs, patch);
+  await sset(GAME_KEY, next);
+  return next;
+}
+async function getRegistry(){ return (await sget(REGISTRY_KEY)) || []; }
+async function addToRegistry(name){
+  const r = await getRegistry();
+  if(!r.includes(name)){ r.push(name); await sset(REGISTRY_KEY, r); }
+}
+async function getTeam(name){ return await sget(teamKey(name)); }
+async function saveTeam(t){ return await sset(teamKey(t.name), t); }
+async function getOrCreateTeam(name){
+  let t = await getTeam(name);
+  if(t) return t;
+  t = {name, cash:START_CASH, investments:{}, hints:{}, history:[]};
+  const ok = await saveTeam(t);
+  if(!ok) return null; // 저장 실패 - 호출부에서 에러를 보여줌
+  await addToRegistry(name);
+  return t;
+}
+function r1(n){ return Math.round(n*10)/10; }
+function fmt(n){
+  const v = r1(n);
+  return (Number.isInteger(v) ? v : v.toFixed(1)).toString();
+}
+
+/* ==================== 게임 로직 ==================== */
+async function buyHint(teamName, company){
+  const gs = await getGameState();
+  const t = await getTeam(teamName);
+  if(!t) return;
+  const round = gs.round;
+  if(!t.hints[round]) t.hints[round] = {};
+  if(t.hints[round][company]) return t;
+  if(t.cash < HINT_COST){ await showAlert("정보통을 살 현금이 부족합니다."); return t; }
+  t.cash = r1(t.cash - HINT_COST);
+  t.hints[round][company] = true;
+  await saveTeam(t);
+  return t;
+}
+
+async function submitInvestment(teamName, company, amount){
+  const gs = await getGameState();
+  const t = await getTeam(teamName);
+  if(!t) return;
+  const round = gs.round;
+  amount = Math.max(0, r1(amount||0));
+  let cash = t.cash;
+  const prev = t.investments[round];
+  if(prev) cash = r1(cash + prev.amount);
+  if(amount > cash){ await showAlert("보유 현금보다 많이 투자할 수 없습니다."); return t; }
+  cash = r1(cash - amount);
+  t.cash = cash;
+  if(amount>0 && company){
+    t.investments[round] = {company, amount};
+  } else {
+    delete t.investments[round];
+  }
+  await saveTeam(t);
+  return t;
+}
+
+async function revealRound(){
+  const gs = await getGameState();
+  const round = gs.round;
+  const roundData = ROUNDS[round-1];
+  const names = await getRegistry();
+  for(const name of names){
+    const t = await getTeam(name);
+    if(!t) continue;
+    const inv = t.investments[round];
+    let result = null;
+    if(inv && inv.amount>0){
+      const pct = roundData.companies[inv.company].pct;
+      const resultAmount = r1(inv.amount*(1+pct));
+      t.cash = r1(t.cash + resultAmount);
+      result = {company:inv.company, amount:inv.amount, pct, resultAmount};
+    }
+    t.history.push({round, result, cashAfter:t.cash});
+    await saveTeam(t);
+  }
+  await setGameState({phase:"revealed"});
+}
+
+async function nextRound(){
+  const gs = await getGameState();
+  if(gs.round>=TOTAL_ROUNDS){ await setGameState({phase:"ended"}); }
+  else { await setGameState({round:gs.round+1, phase:"playing"}); }
+}
+
+async function startGame(){ await setGameState({phase:"playing", round:1}); }
+
+// 진행자가 특정 팀의 자산을 임의로 조정(지급)한다. amount는 양수/음수 모두 가능.
+async function adjustTeamCash(teamName, amount){
+  const t = await getTeam(teamName);
+  if(!t) return null;
+  t.cash = r1(t.cash + amount);
+  await saveTeam(t);
+  return t;
+}
+
+async function resetGame(){
+  const names = await getRegistry();
+  for(const n of names){ await sdel(teamKey(n)); }
+  await sset(REGISTRY_KEY, []);
+  await sset(GAME_KEY, {phase:"lobby", round:1});
+}
+
+/* ==================== 렌더링 엔진 ==================== */
+const app = document.getElementById("app");
+let S = {view:"role", teamName:"", facilitatorAuthed:false};
+let pollTimer = null;
+
+// 일부 iframe/웹뷰 환경에서는 브라우저 기본 confirm()/alert()가 차단되어
+// 버튼을 눌러도 아무 반응이 없는 것처럼 보일 수 있어 자체 모달로 대체한다.
+function showModal(message, {okText="확인", cancelText=null} = {}){
+  return new Promise(resolve=>{
+    const overlay = document.createElement("div");
+    overlay.style.cssText = "position:fixed;inset:0;background:rgba(70,45,5,0.5);z-index:999;display:flex;align-items:center;justify-content:center;padding:24px;";
+    const box = document.createElement("div");
+    box.style.cssText = "background:linear-gradient(180deg, var(--ink-3), var(--ink-2));border:1px solid rgba(240,165,0,0.4);border-radius:14px;padding:22px;max-width:340px;width:100%;color:var(--text);font-family:var(--sans);box-shadow:0 20px 50px -12px rgba(120,80,0,0.3);";
+    const msg = document.createElement("div");
+    msg.style.cssText = "font-size:14px;line-height:1.65;margin-bottom:18px;color:var(--parchment);";
+    msg.textContent = message;
+    const btnRow = document.createElement("div");
+    btnRow.style.cssText = "display:flex; gap:8px;";
+    const cleanup = (val)=>{ document.body.removeChild(overlay); resolve(val); };
+    if(cancelText){
+      const cancelBtn = document.createElement("button");
+      cancelBtn.textContent = cancelText;
+      cancelBtn.className = "btn ghost";
+      cancelBtn.style.marginTop = "0";
+      cancelBtn.onclick = ()=> cleanup(false);
+      btnRow.appendChild(cancelBtn);
+    }
+    const okBtn = document.createElement("button");
+    okBtn.textContent = okText;
+    okBtn.className = "btn";
+    okBtn.style.marginTop = "0";
+    okBtn.onclick = ()=> cleanup(true);
+    btnRow.appendChild(okBtn);
+    box.appendChild(msg);
+    box.appendChild(btnRow);
+    overlay.appendChild(box);
+    document.body.appendChild(overlay);
+    okBtn.focus();
+  });
+}
+function showAlert(message){ return showModal(message, {okText:"확인"}); }
+function showConfirm(message, okText){ return showModal(message, {okText: okText||"확인", cancelText:"취소"}); }
+
+// 진행자가 팀에게 지급할 금액을 입력받는 커스텀 프롬프트 (숫자 입력 전용)
+function showPrompt(message, defaultValue=""){
+  return new Promise(resolve=>{
+    const overlay = document.createElement("div");
+    overlay.style.cssText = "position:fixed;inset:0;background:rgba(70,45,5,0.5);z-index:999;display:flex;align-items:center;justify-content:center;padding:24px;";
+    const box = document.createElement("div");
+    box.style.cssText = "background:linear-gradient(180deg, var(--ink-3), var(--ink-2));border:1px solid rgba(240,165,0,0.4);border-radius:14px;padding:22px;max-width:340px;width:100%;color:var(--text);font-family:var(--sans);box-shadow:0 20px 50px -12px rgba(120,80,0,0.3);";
+    const msg = document.createElement("div");
+    msg.style.cssText = "font-size:14px;line-height:1.65;margin-bottom:14px;color:var(--parchment);";
+    msg.textContent = message;
+    const input = document.createElement("input");
+    input.type = "number";
+    input.step = "1";
+    input.value = defaultValue;
+    input.placeholder = "지급할 금액 (억)";
+    input.style.cssText = "width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(240,165,0,0.3); background:var(--ink); color:var(--parchment); font-family:var(--mono); font-size:16px; margin-bottom:14px; box-sizing:border-box;";
+    const btnRow = document.createElement("div");
+    btnRow.style.cssText = "display:flex; gap:8px;";
+    const cleanup = (val)=>{ document.body.removeChild(overlay); resolve(val); };
+    const cancelBtn = document.createElement("button");
+    cancelBtn.textContent = "취소";
+    cancelBtn.className = "btn ghost";
+    cancelBtn.style.marginTop = "0";
+    cancelBtn.onclick = ()=> cleanup(null);
+    const okBtn = document.createElement("button");
+    okBtn.textContent = "지급하기";
+    okBtn.className = "btn";
+    okBtn.style.marginTop = "0";
+    okBtn.onclick = ()=> cleanup(input.value);
+    btnRow.appendChild(cancelBtn);
+    btnRow.appendChild(okBtn);
+    box.appendChild(msg);
+    box.appendChild(input);
+    box.appendChild(btnRow);
+    overlay.appendChild(box);
+    document.body.appendChild(overlay);
+    input.focus();
+  });
+}
+
+function setView(v){ S.view = v; draw(); }
+
+function tickerText(){
+  const bits = [];
+  ROUNDS.forEach(rd=>{
+    COMPANY_ORDER.forEach(c=>{
+      bits.push(`<span class="co">${COMPANY_META[c].icon} ${c}</span> ${COMPANY_META[c].tag}`);
+    });
+  });
+  return bits;
+}
+function initTicker(){
+  const el = document.getElementById("ticker");
+  const bits = tickerText();
+  el.innerHTML = bits.concat(bits).map(b=>`<span>${b}</span>`).join("<span style='color:#D9C79B'>&nbsp;&nbsp;•&nbsp;&nbsp;</span>");
+}
+initTicker();
+
+function startPolling(fn){
+  stopPolling();
+  pollTimer = setInterval(fn, 2500);
+}
+function stopPolling(){ if(pollTimer){ clearInterval(pollTimer); pollTimer=null; } }
+
+async function draw(){
+  try{
+    if(S.view==="role") return await drawRole();
+    if(S.view==="fac-login") return await drawFacLogin();
+    if(S.view==="fac-dash") return await drawFacDash();
+    if(S.view==="team-join") return await drawTeamJoin();
+    if(S.view==="team-game") return await drawTeamGame();
+  }catch(e){
+    stopPolling();
+    const msg = safeErrStr(e);
+    console.error("draw error:", msg);
+    app.innerHTML = `
+      <div class="brand"><div class="eyebrow">Error</div><h1 style="font-size:22px">화면을 불러오지 못했습니다</h1></div>
+      <div class="card">
+        <div class="muted" style="font-size:12.5px; word-break:break-all; margin-bottom:6px;">${escapeHtml(msg)}</div>
+        <div class="muted" style="font-size:12.5px;">예전 게임의 데이터가 남아 있어 생기는 문제일 수 있습니다. 진행자라면 아래 버튼으로 전체 초기화 후 다시 시도하세요.</div>
+        <button class="btn" id="errRetry">🔄 다시 시도</button>
+        ${S.facilitatorAuthed ? `<button class="btn danger" id="errReset">🔁 전체 초기화 후 다시 시작</button>` : ""}
+        <button class="btn ghost" id="errHome">← 처음으로</button>
+      </div>`;
+    document.getElementById("errRetry").onclick = ()=> draw();
+    document.getElementById("errHome").onclick = ()=> setView("role");
+    const rb = document.getElementById("errReset");
+    if(rb) rb.onclick = async ()=>{
+      if(await showConfirm("서버의 모든 팀과 게임 기록을 삭제하고 처음부터 시작할까요?", "초기화")){
+        rb.disabled = true; rb.textContent = "초기화 중...";
+        await resetGame(); draw();
+      }
+    };
+  }
+}
+
+/* ---------- 역할 선택 ---------- */
+function drawRole(){
+  stopPolling();
+  app.innerHTML = `
+    <div class="brand">
+      <div class="eyebrow">Gumi Church Trading Floor</div>
+      <h1>구미교회, 드림팀,<br>최이레 목사님, 임원진의<br>일생을 건 주식 한판</h1>
+      <div class="sub">우리 교회 4대 기업에 투자하라 — 10억으로 시작하는 ${TOTAL_ROUNDS}라운드 투자 게임</div>
+    </div>
+    <div class="role-grid">
+      <button class="role-btn" id="btn-fac">
+        <div class="ic">🎙️</div>
+        <div><b>진행자로 입장</b><small>라운드를 진행하고 결과를 공개합니다</small></div>
+      </button>
+      <button class="role-btn" id="btn-team">
+        <div class="ic">🧑‍🤝‍🧑</div>
+        <div><b>팀으로 참가</b><small>우리 팀 이름으로 접속해 투자합니다</small></div>
+      </button>
+    </div>
+    <div class="footer-note">각 팀은 태블릿/폰으로 이 주소에 접속해 팀 이름을 입력하면 됩니다.<br>진행자는 별도 화면에서 라운드를 진행하세요.</div>
+  `;
+  document.getElementById("btn-fac").onclick = ()=> setView("fac-login");
+  document.getElementById("btn-team").onclick = ()=> setView("team-join");
+}
+
+/* ---------- 진행자 PIN ---------- */
+function drawFacLogin(){
+  app.innerHTML = `
+    <div class="brand"><div class="eyebrow">Facilitator Access</div><h1 style="font-size:24px">진행자 입장</h1></div>
+    <div class="card">
+      <label>진행자 PIN</label>
+      <input type="password" id="pin" inputmode="numeric" placeholder="PIN 입력">
+      <button class="btn" id="go">입장하기</button>
+      <button class="btn ghost" id="back">← 역할 다시 선택</button>
+    </div>
+  `;
+  document.getElementById("go").onclick = async ()=>{
+    const v = document.getElementById("pin").value;
+    if(v!==FACILITATOR_PIN){ await showAlert("PIN이 올바르지 않습니다."); return; }
+    const btn = document.getElementById("go");
+    btn.disabled = true; btn.textContent = "서버 연결 확인 중…";
+    const TIMEOUT = Symbol("timeout");
+    const r = await Promise.race([ sget(GAME_KEY), new Promise(res=>setTimeout(()=>res(TIMEOUT), 10000)) ]);
+    if(r===TIMEOUT || lastStorageError){
+      btn.disabled = false; btn.textContent = "입장하기";
+      await showAlert("PIN은 맞지만 서버(Supabase)에 연결되지 않습니다.\n" + (r===TIMEOUT ? "10초 안에 응답이 없습니다. Supabase 프로젝트가 켜지는 중(Coming up)이거나 일시정지 상태일 수 있습니다." : lastStorageError));
+      return;
+    }
+    S.facilitatorAuthed=true; setView("fac-dash");
+  };
+  document.getElementById("back").onclick = ()=> setView("role");
+}
+
+/* ---------- 진행자 대시보드 ---------- */
+async function drawFacDash(){
+  const gs = await getGameState();
+  const names = await getRegistry();
+  const teams = [];
+  for(const n of names){ const t = await getTeam(n); if(t) teams.push(t); }
+  teams.sort((a,b)=> b.cash - a.cash);
+
+  const roundData = gs.round<=TOTAL_ROUNDS ? ROUNDS[gs.round-1] : null;
+  const phaseLabel = {lobby:"대기중", playing:"투자 진행중", revealed:"결과 공개됨", ended:"게임 종료"}[gs.phase];
+
+  let controls = "";
+  if(gs.phase==="lobby"){
+    controls = `<button class="btn" id="start">🚀 게임 시작 (1라운드)</button>`;
+  } else if(gs.phase==="playing"){
+    controls = `<button class="btn" id="reveal">🎬 ${gs.round}라운드 결과 공개</button>`;
+  } else if(gs.phase==="revealed"){
+    controls = gs.round<TOTAL_ROUNDS
+      ? `<button class="btn" id="next">➡️ ${gs.round+1}라운드로 진행</button>`
+      : `<button class="btn" id="finish">🏆 최종 결과 발표</button>`;
+  } else if(gs.phase==="ended"){
+    controls = `<div class="center muted" style="padding:8px 0">게임이 종료되었습니다. 최종 순위를 팀 화면에서 확인할 수 있습니다.</div>`;
+  }
+
+  const submittedCount = teams.filter(t=> t.investments[gs.round]).length;
+
+  const negativeCount = teams.filter(t=> t.cash<0).length;
+
+  app.innerHTML = `
+    <div class="brand"><div class="eyebrow">Facilitator Dashboard</div><h1 style="font-size:24px">진행자 화면</h1></div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <div><span class="dot ${gs.phase!=='lobby'?'on':'off'}"></span><b>${gs.round}라운드</b> · ${phaseLabel}</div>
+        <div class="muted" style="font-size:12px">참가 팀 ${teams.length}개</div>
+      </div>
+      ${roundData ? `<div class="round-tag">${roundData.title}</div><div class="round-title" style="font-size:18px; margin-bottom:6px;">${roundData.subtitle}</div>` : ""}
+      ${gs.phase==="playing" ? `<div class="muted" style="font-size:12.5px; margin-bottom:10px;">투자 제출 완료: ${submittedCount} / ${teams.length}팀</div>` : ""}
+      ${controls}
+    </div>
+
+    ${negativeCount>0 ? `<div class="card" style="border-color:rgba(229,72,59,0.5); background:var(--down-bg);">⚠️ 자산이 0억 미만인 팀이 ${negativeCount}개 있습니다. 아래 표에서 "지급" 버튼으로 추가 자금을 줄 수 있습니다.</div>` : ""}
+
+    <div class="card">
+      <div style="font-family:var(--serif); font-size:15px; color:var(--parchment); margin-bottom:10px;">팀별 현황</div>
+      <div style="overflow-x:auto;">
+      <table class="dash">
+        <thead><tr><th>순위</th><th>팀</th><th>보유자산</th><th>이번 라운드</th><th></th></tr></thead>
+        <tbody>
+        ${teams.length===0 ? `<tr><td colspan="5" class="muted center" style="padding:16px 0">아직 참가한 팀이 없습니다</td></tr>` : teams.map((t,i)=>{
+          const inv = t.investments[gs.round];
+          const badge = i===0?'g':i===1?'s':i===2?'b':'';
+          const negative = t.cash < 0;
+          return `<tr>
+            <td><span class="rank-badge ${badge}">${i+1}</span></td>
+            <td>${escapeHtml(t.name)}</td>
+            <td style="${negative?'color:var(--down); font-weight:700;':''}">${negative?'⚠️ ':''}${fmt(t.cash)}억</td>
+            <td>${inv ? `${COMPANY_META[inv.company].icon} ${inv.company} ${inv.amount}억` : `<span class="muted">-</span>`}</td>
+            <td><button class="hint-btn" data-give="${escapeHtml(t.name)}" style="white-space:nowrap;">💰 지급</button></td>
+          </tr>`;
+        }).join("")}
+        </tbody>
+      </table>
+      </div>
+    </div>
+
+    <button class="btn ghost" id="refresh">🔄 새로고침</button>
+
+    <div class="divider"></div>
+    <button class="btn danger" id="restart">🔁 게임 재시작 (팀 명단 포함 전체 초기화)</button>
+  `;
+
+  document.querySelectorAll("[data-give]").forEach(btn=>{
+    btn.onclick = async ()=>{
+      const name = btn.dataset.give;
+      const val = await showPrompt(`${name}팀에게 지급할 금액을 입력하세요 (억 단위, 음수 입력 시 차감).`, "10");
+      if(val===null || val==="") return;
+      const amount = parseFloat(val);
+      if(isNaN(amount)) { await showAlert("숫자를 입력해주세요."); return; }
+      await adjustTeamCash(name, amount);
+      drawFacDash();
+    };
+  });
+
+  const startBtn = document.getElementById("start");
+  if(startBtn) startBtn.onclick = async ()=>{ await startGame(); drawFacDash(); };
+  const revealBtn = document.getElementById("reveal");
+  if(revealBtn) revealBtn.onclick = async ()=>{ revealBtn.disabled=true; revealBtn.textContent="공개 처리중..."; await revealRound(); drawFacDash(); };
+  const nextBtn = document.getElementById("next");
+  if(nextBtn) nextBtn.onclick = async ()=>{ await nextRound(); drawFacDash(); };
+  const finishBtn = document.getElementById("finish");
+  if(finishBtn) finishBtn.onclick = async ()=>{ await setGameState({phase:"ended"}); drawFacDash(); };
+  document.getElementById("refresh").onclick = ()=> drawFacDash();
+  document.getElementById("restart").onclick = async (e)=>{
+    const ok = await showConfirm("게임을 처음부터 다시 시작할까요? 참가한 모든 팀의 명단과 자산 기록이 전부 삭제되며, 팀들은 이름을 다시 입력해 새로 참가해야 합니다. 되돌릴 수 없습니다.", "재시작");
+    if(ok){
+      e.target.disabled = true; e.target.textContent = "재시작 처리중...";
+      await resetGame();
+      drawFacDash();
+    }
+  };
+
+  startPolling(drawFacDash);
+}
+
+/* ---------- 팀 참가 ---------- */
+function drawTeamJoin(){
+  stopPolling();
+  const resetNotice = S.justReset ? `<div class="card" style="border-color:rgba(229,72,59,0.4); background:var(--down-bg); text-align:center; font-size:13px;">⚠️ 진행자가 게임을 완전히 초기화했습니다. 팀 이름을 다시 입력해 새로 참가해주세요.</div>` : "";
+  S.justReset = false;
+  app.innerHTML = `
+    <div class="brand"><div class="eyebrow">Team Entry</div><h1 style="font-size:24px">팀으로 참가</h1></div>
+    ${resetNotice}
+    <div class="card">
+      <label>팀 이름</label>
+      <input type="text" id="tname" placeholder="예: 은혜조" maxlength="12" value="${escapeHtml(S.teamName||"")}">
+      <button class="btn" id="join">입장하기</button>
+      <button class="btn ghost" id="back">← 역할 다시 선택</button>
+    </div>
+    <div class="footer-note">시작 자금은 10억입니다. 이미 참가한 팀 이름을 입력하면 이어서 접속됩니다.</div>
+  `;
+  document.getElementById("join").onclick = async ()=>{
+    const name = document.getElementById("tname").value.trim();
+    if(!name){ await showAlert("팀 이름을 입력해주세요."); return; }
+    const btn = document.getElementById("join");
+    btn.disabled = true; btn.textContent = "입장 중...";
+    S.teamName = name;
+    const t = await getOrCreateTeam(name);
+    if(!t){
+      btn.disabled = false; btn.textContent = "입장하기";
+      await showAlert("서버 저장에 실패했습니다. 이 오류를 진행자에게 전달해주세요:\n\n" + (lastStorageError || "알 수 없는 오류"));
+      return;
+    }
+    setView("team-game");
+  };
+  document.getElementById("back").onclick = ()=> setView("role");
+}
+
+/* ---------- 팀 게임 화면 ---------- */
+let teamLocalPick = {company:null, amount:0};
+
+async function drawTeamGame(){
+  const gs = await getGameState();
+  const t = await getTeam(S.teamName);
+  if(!t){
+    if(lastStorageError){
+      app.innerHTML = `
+        <div class="card" style="border-color:rgba(229,72,59,0.5); background:var(--down-bg);">
+          <div style="font-family:var(--serif); font-size:15px; color:var(--parchment); margin-bottom:8px;">⚠️ 서버 연결 오류</div>
+          <div class="muted" style="font-size:12.5px; line-height:1.6; margin-bottom:10px;">Supabase 연결에 문제가 있습니다. 진행자에게 아래 내용을 전달해주세요:</div>
+          <div style="font-family:var(--mono); font-size:11px; color:var(--down); background:var(--ink); padding:10px; border-radius:8px; word-break:break-all;">${escapeHtml(lastStorageError)}</div>
+        </div>
+        <button class="btn" id="retry">🔄 다시 시도</button>
+      `;
+      document.getElementById("retry").onclick = ()=> drawTeamGame();
+      return;
+    }
+    S.justReset = true; setView("team-join"); return;
+  }
+
+  if(gs.phase==="lobby") return drawTeamLobby(t);
+  if(gs.phase==="playing") return drawTeamPlaying(gs, t);
+  if(gs.phase==="revealed") return drawTeamRevealed(gs, t);
+  if(gs.phase==="ended") return drawTeamEnded(t);
+}
+
+function pips(round){
+  let s = `<div class="round-pips">`;
+  for(let i=1;i<=TOTAL_ROUNDS;i++){
+    const cls = i<round ? "done" : i===round ? "now" : "";
+    s += `<div class="pip ${cls}"></div>`;
+  }
+  return s + `</div>`;
+}
+
+function drawTeamLobby(t){
+  app.innerHTML = `
+    ${cashBadge(t)}
+    <div class="card center" style="padding:36px 20px;">
+      <div style="font-size:34px; margin-bottom:10px;">⏳</div>
+      <div style="font-family:var(--serif); font-size:17px; color:var(--parchment); margin-bottom:6px;">${escapeHtml(t.name)}팀, 상장 준비 완료!</div>
+      <div class="muted" style="font-size:13px;">진행자가 게임을 시작하면 1라운드가 열립니다.</div>
+    </div>
+    <button class="btn ghost" id="leave">팀 나가기</button>
+  `;
+  document.getElementById("leave").onclick = ()=> setView("role");
+  startPolling(drawTeamGame);
+}
+
+function cashBadge(t){
+  const negative = t.cash < 0;
+  return `<div class="cash-badge"><div><div class="lbl">${escapeHtml(t.name)} · 보유 자산</div><div class="amt" style="${negative?'color:var(--down);':''}">${fmt(t.cash)}억</div></div><div style="font-size:26px">${negative?'⚠️':'💰'}</div></div>`;
+}
+
+// 라운드별 자산 변화를 보여주는 미니 수익률 라인 차트 (history: [{round, cashAfter}, ...])
+function equityChartSVG(history){
+  const W=300, H=120, padL=6, padR=6, padT=14, padB=22;
+  const COLOR_UP = "#16A05A", COLOR_DOWN = "#E5483B", COLOR_DOT_STROKE = "#FFFFFF", COLOR_MUTED = "#85785F";
+  const pts = [{round:0, cash:START_CASH}, ...history.map(h=>({round:h.round, cash:h.cashAfter}))];
+  const vals = pts.map(p=>p.cash);
+  let maxV = Math.max(START_CASH, ...vals);
+  let minV = Math.min(0, ...vals);
+  if(maxV===minV){ maxV += 10; }
+  const xFor = i => padL + (i/TOTAL_ROUNDS)*(W-padL-padR);
+  const yFor = v => padT + (1-(v-minV)/(maxV-minV))*(H-padT-padB);
+  const zeroY = yFor(0);
+  const linePts = pts.map(p=> `${xFor(p.round)},${yFor(p.cash)}`).join(" ");
+  const last = pts[pts.length-1];
+  const up = last.cash >= START_CASH;
+  const color = up ? COLOR_UP : COLOR_DOWN;
+  const dots = pts.map(p=> `<circle cx="${xFor(p.round)}" cy="${yFor(p.cash)}" r="4" fill="${color}" stroke="${COLOR_DOT_STROKE}" stroke-width="2"/>`).join("");
+  const labels = pts.map(p=> `<text x="${xFor(p.round)}" y="${H-6}" font-size="9" fill="${COLOR_MUTED}" text-anchor="middle" font-family="monospace">${p.round===0?'시작':p.round+'R'}</text>`).join("");
+  const startLine = `<line x1="${padL}" y1="${yFor(START_CASH)}" x2="${W-padR}" y2="${yFor(START_CASH)}" stroke="rgba(240,165,0,0.35)" stroke-dasharray="3,3"/>`;
+  const zeroLine = minV<0 ? `<line x1="${padL}" y1="${zeroY}" x2="${W-padR}" y2="${zeroY}" stroke="rgba(229,72,59,0.4)" stroke-dasharray="3,3"/>` : "";
+  const returnPct = Math.round((last.cash/START_CASH-1)*1000)/10;
+  return `
+    <svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="width:100%; height:auto; display:block;" xmlns="http://www.w3.org/2000/svg">
+      ${startLine}${zeroLine}
+      <polyline points="${linePts}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      ${dots}
+      ${labels}
+    </svg>
+    <div class="center" style="font-family:var(--mono); font-size:13px; margin-top:4px; color:${up?'#16A05A':'#E5483B'};">
+      누적 수익률 ${returnPct>0?'+':''}${returnPct}% (${fmt(last.cash)}억)
+    </div>`;
+}
+
+function drawTeamPlaying(gs, t){
+  const rd = ROUNDS[gs.round-1];
+  const inv = t.investments[gs.round] || {company:null, amount:0};
+  const hints = t.hints[gs.round] || {};
+  if(teamLocalPick.round !== gs.round){
+    teamLocalPick = {round:gs.round, company:inv.company, amount:inv.amount};
+  }
+
+  app.innerHTML = `
+    ${cashBadge(t)}
+    ${pips(gs.round)}
+    <div class="round-tag">${rd.title} · ${rd.subtitle}</div>
+    <div class="muted" style="font-size:11.5px; margin-bottom:12px;">☎️ 정보통을 사면 힌트가 공개됩니다. 힌트를 곱씹어 상승/하락을 추리해보세요!</div>
+
+    <div id="companies"></div>
+
+    <div class="card invest-box">
+      <label>투자 금액 선택 (한 번 클릭 = 해당 금액 추가 · 더블클릭 = 2배로 추가)</label>
+      <div class="center" style="font-family:var(--mono); font-size:22px; color:var(--gold-soft); margin:10px 0;" id="amtTotal">${teamLocalPick.amount||0}억</div>
+      <div class="amt-grid" id="amtGrid"></div>
+      <label style="margin-top:14px;">0.1억 단위로 세밀하게 조정</label>
+      <div class="amt-grid" id="amtGridSmall"></div>
+      <button class="btn ghost" id="amtReset" style="margin-top:10px;">↺ 금액 초기화</button>
+      <button class="btn" id="submit">✅ 투자 확정</button>
+      <div class="status-line">${inv.company ? `현재 제출: ${COMPANY_META[inv.company].icon} ${inv.company}에 ${inv.amount}억` : "아직 제출하지 않았습니다"}</div>
+    </div>
+    <button class="btn ghost" id="refresh">🔄 새로고침 (진행자 화면 확인)</button>
+  `;
+
+  const amtGridEl = document.getElementById("amtGrid");
+  amtGridEl.innerHTML = Array.from({length:10}, (_,i)=> i+1).map(n=>{
+    return `<button class="amt-btn" data-amt="${n}">${n}억</button>`;
+  }).join("");
+
+  const amtGridSmallEl = document.getElementById("amtGridSmall");
+  amtGridSmallEl.innerHTML = Array.from({length:10}, (_,i)=> r1((i+1)*0.1)).map(n=>{
+    return `<button class="amt-btn" data-amt="${n}">${n}억</button>`;
+  }).join("");
+
+  function addAmount(n){
+    teamLocalPick.amount = r1(Math.min(t.cash, (teamLocalPick.amount||0) + n));
+    document.getElementById("amtTotal").textContent = teamLocalPick.amount + "억";
+  }
+  function wireAmtButtons(container){
+    container.querySelectorAll("[data-amt]").forEach(btn=>{
+      const n = parseFloat(btn.dataset.amt);
+      btn.addEventListener("click", (e)=>{
+        if(e.detail > 1) return; // 더블클릭의 일부로 발생한 두번째 클릭은 무시 (dblclick에서 처리)
+        addAmount(n);
+      });
+      btn.addEventListener("dblclick", ()=>{
+        addAmount(n); // 첫 클릭에서 이미 n을 더했으므로, 여기서 한 번 더 더해 총 2n(2배)이 되게 함
+      });
+    });
+  }
+  wireAmtButtons(amtGridEl);
+  wireAmtButtons(amtGridSmallEl);
+  document.getElementById("amtReset").onclick = ()=>{
+    teamLocalPick.amount = 0;
+    document.getElementById("amtTotal").textContent = "0억";
+  };
+
+  const compEl = document.getElementById("companies");
+  compEl.innerHTML = COMPANY_ORDER.map(name=>{
+    const c = rd.companies[name];
+    const bought = !!hints[name];
+    const selected = teamLocalPick.company===name;
+    return `
+      <div class="co-card ${selected?'selected':''}" data-co="${name}">
+        <div class="co-head"><span class="ic">${COMPANY_META[name].icon}</span><b>${name}(주)</b></div>
+        ${bought ? `<div class="hint-result" style="color:var(--gold-soft); background:rgba(240,165,0,0.14); font-family:var(--sans); font-weight:500; font-size:12.5px; line-height:1.5; margin-bottom:8px;">💡 ${c.hint}</div>` : ""}
+        <div class="co-actions">
+          ${bought
+            ? ""
+            : `<button class="hint-btn" data-hint="${name}">☎️ 정보통 구매 (${HINT_COST}억)</button>`}
+          <button class="pick-btn ${selected?'active':''}" data-pick="${name}">${selected ? '선택됨 ✓' : '이 기업에 투자'}</button>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  compEl.querySelectorAll("[data-hint]").forEach(btn=>{
+    btn.onclick = async ()=>{
+      btn.disabled = true; btn.textContent = "구매중...";
+      const updated = await buyHint(S.teamName, btn.dataset.hint);
+      drawTeamPlaying(gs, updated || t);
+    };
+  });
+  compEl.querySelectorAll("[data-pick]").forEach(btn=>{
+    btn.onclick = ()=>{
+      teamLocalPick.company = btn.dataset.pick;
+      drawTeamPlaying(gs, t);
+    };
+  });
+
+  document.getElementById("submit").onclick = async ()=>{
+    if(!teamLocalPick.company){ await showAlert("투자할 기업을 선택해주세요."); return; }
+    if(!teamLocalPick.amount){ await showAlert("투자 금액을 선택해주세요."); return; }
+    const updated = await submitInvestment(S.teamName, teamLocalPick.company, teamLocalPick.amount);
+    if(updated){ drawTeamPlaying(gs, updated); }
+  };
+  document.getElementById("refresh").onclick = ()=> drawTeamGame();
+
+  startPolling(drawTeamGame);
+}
+
+function drawTeamRevealed(gs, t){
+  const rd = ROUNDS[gs.round-1];
+  const hist = t.history.find(h=> h.round===gs.round);
+  const result = hist ? hist.result : null;
+  const hints = t.hints[gs.round] || {};
+
+  let banner;
+  if(result){
+    const dir = result.pct>0 ? "up" : "down";
+    banner = `
+      <div class="outcome-banner ${dir}">
+        <div class="big">${result.pct>0?'+':''}${Math.round(result.pct*100)}%</div>
+        <div class="small">${COMPANY_META[result.company].icon} ${result.company}에 ${result.amount}억 투자 → ${fmt(result.resultAmount)}억으로 정산</div>
+      </div>`;
+  } else {
+    banner = `<div class="outcome-banner flat"><div class="big">투자 없음</div><div class="small">이번 라운드는 투자하지 않았습니다</div></div>`;
+  }
+
+  const hintNames = Object.keys(hints);
+  const hintReview = hintNames.length ? `
+    <div class="card">
+      <div style="font-family:var(--serif); font-size:14.5px; color:var(--parchment); margin-bottom:10px;">💡 구매했던 정보통 힌트</div>
+      ${hintNames.map(name=>{
+        return `<div class="result-row" style="flex-direction:column; align-items:stretch; gap:4px;">
+          <div class="name">${COMPANY_META[name].icon} ${name}</div>
+          <div style="font-family:var(--sans); font-size:12.5px; line-height:1.5; color:var(--gold-soft);">${rd.companies[name].hint}</div>
+        </div>`;
+      }).join("")}
+    </div>` : "";
+
+  app.innerHTML = `
+    ${cashBadge(t)}
+    ${pips(gs.round)}
+    <div class="round-tag">${rd.title} 결과 공개</div>
+    <div class="round-title" style="font-size:19px;">${rd.subtitle}</div>
+    <div class="narration">${rd.narration}</div>
+    ${banner}
+    <div class="card">
+      <div style="font-family:var(--serif); font-size:14.5px; color:var(--parchment); margin-bottom:6px;">📊 우리 팀 수익률 추이</div>
+      ${equityChartSVG(t.history)}
+    </div>
+    ${hintReview}
+    <div class="card">
+      <div style="font-family:var(--serif); font-size:14.5px; color:var(--parchment); margin-bottom:10px;">이번 라운드 전체 시세</div>
+      ${COMPANY_ORDER.map(name=>{
+        const c = rd.companies[name];
+        const dir = c.pct>0 ? "up":"down";
+        const mine = result && result.company===name;
+        return `<div class="result-row ${mine?'my-pick':''}" style="flex-direction:column; align-items:stretch; gap:6px;">
+          <div style="display:flex; align-items:center; justify-content:space-between;">
+            <div class="name">${COMPANY_META[name].icon} ${name}</div>
+            <div class="pct ${dir}">${c.pct>0?'+':''}${Math.round(c.pct*100)}%</div>
+          </div>
+          <div class="co-desc" style="margin-bottom:0;">${c.desc}</div>
+        </div>`;
+      }).join("")}
+    </div>
+    <div class="center muted" style="font-size:12.5px; margin-top:6px;">진행자가 다음 라운드를 열 때까지 잠시 기다려주세요.</div>
+    <button class="btn ghost" id="refresh" style="margin-top:14px;">🔄 새로고침</button>
+  `;
+  document.getElementById("refresh").onclick = ()=> drawTeamGame();
+  startPolling(drawTeamGame);
+}
+
+async function drawTeamEnded(t){
+  const names = await getRegistry();
+  const all = [];
+  for(const n of names){ const tt = await getTeam(n); if(tt) all.push(tt); }
+  all.sort((a,b)=> b.cash-a.cash);
+  const myRank = all.findIndex(x=> x.name===t.name)+1;
+  const medal = ["🥇","🥈","🥉"];
+
+  app.innerHTML = `
+    ${cashBadge(t)}
+    <div class="trophy">🏆</div>
+    <div class="brand" style="margin-top:0;"><h1 style="font-size:24px;">최종 결과</h1><div class="sub">${TOTAL_ROUNDS}라운드 투자가 모두 종료되었습니다</div></div>
+
+    <div class="card center">
+      <div class="muted" style="font-size:12px;">${escapeHtml(t.name)}팀 최종 순위</div>
+      <div style="font-family:var(--serif); font-size:30px; color:var(--gold-soft); margin:6px 0;">${myRank}위</div>
+      <div style="font-family:var(--mono); font-size:20px; color:var(--parchment);">${fmt(t.cash)}억</div>
+    </div>
+
+    <div class="card">
+      <div style="font-family:var(--serif); font-size:14.5px; color:var(--parchment); margin-bottom:6px;">📊 우리 팀 전체 수익률</div>
+      ${equityChartSVG(t.history)}
+    </div>
+
+    <div class="card">
+      <table class="dash">
+        <thead><tr><th>순위</th><th>팀</th><th>최종자산</th></tr></thead>
+        <tbody>
+        ${all.map((x,i)=>`<tr>
+          <td>${medal[i]||('#'+(i+1))}</td>
+          <td>${escapeHtml(x.name)}${x.name===t.name?' (우리팀)':''}</td>
+          <td>${fmt(x.cash)}억</td>
+        </tr>`).join("")}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <div style="font-family:var(--serif); font-size:14.5px; color:var(--parchment); margin-bottom:8px;">⛪ 마지막 한마디</div>
+      <div class="muted" style="font-size:13px; line-height:1.7;">
+        올 한 해 주가는 오르락내리락했지만, 그 모든 순간을 함께 웃고, 지치고, 버텨낸 우리 공동체야말로 진짜 우량주입니다. 오늘의 순위보다 중요한 건, 내년에도 함께 '매수'할 우리라는 사실! 📈🙏
+      </div>
+    </div>
+    <button class="btn ghost" id="refresh">🔄 순위 새로고침</button>
+  `;
+  document.getElementById("refresh").onclick = ()=> drawTeamGame();
+  startPolling(drawTeamGame);
+}
+
+function escapeHtml(s){
+  return (s||"").replace(/[&<>"']/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+
+/* ==================== 시작 ==================== */
+draw();
+</script>
+</body>
+</html>
